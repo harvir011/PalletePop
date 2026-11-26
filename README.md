@@ -50,10 +50,10 @@ Built using Vanilla JavaScript, HTML5, and CSS3, the application combines a clea
 
 ## Screenshots
 
-### Light Mode
+### Light Mode Screenshot
 ![PalettePop Light Mode](screenshots/light-mode.png)
 
-### Dark Mode
+### Dark Mode Screenshot
 ![PalettePop Dark Mode](screenshots/dark-mode.png)
 
 ## 📂 Project Structure
