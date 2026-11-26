@@ -1,4 +1,4 @@
-# 🎨 PalettePop — Color Palette Generator
+# 🎨 PalettePop — A Color Palette Generator
 
 <p align="center">
   <strong>Colors that click. Creativity that flows.</strong>
